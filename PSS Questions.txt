@@ -1,0 +1,984 @@
+1.	A government agency charges license fees for small businesses. The agency uses Public Sector Solutions to automate the license application process and dynamically calculate the license fee (based on multiple parameters, ex: revenue, industry type, etc..) for a specific business customer.
+Which public sector tools should be leveraged tor this use case?
+a.	Application form using Omniscripts and embed the license fee logic using integration procedures
+b.	Application form using Flows and embed the Business Rules Engine to derive the license fee in the process.
+c.	Application form using Omniscripts and embed the Business Rules Engine to derive the license fee in the process
+d.	Application form using Omniscripts and embed the license fee logic using triggered flows
+
+Answer: C
+2.	A government agency runs various research and grant programs for scholars. They have decided to use the Individual Application object in Grants Management for Public Sector Solutions. 
+Which Salesforce features must be enabled to support this use case?
+a.	Salesforce Flow
+b.	Product Schedule
+c.	Person Accounts
+d.	Custom Object for Applications
+
+Answer: C
+3.	A government agency using Public Sector Solutions often has to perform onsite visits for compliance inspections. Various internal teams across the government agency need to have visibility into and collaborate on inspections.
+Which Public Sector Solutions feature should be used to automate inspection tasks works and drive internal collaboration?
+a.	OmniStudio
+b.	Action Plans
+c.	Data Raptors
+d.	Business Rules Engine
+
+Answer: B
+4.	A Consultant has been asked to create a widget that aggregates and calculates information from multiple unrelated objects.
+Working with OmniStudio, which tool can accomplish this declaratively?
+a.	Integration Procedures
+b.	MuleSoft Integration
+c.	SOQL Queries
+d.	Apex Classes
+
+Answer: A
+5.	A customer wants to implement a customer community. Authenticated users will be able to log cases, manage their account and contact information, and apply/view their grant applications.
+What two security settings should be configured to ensure the community is secure and no extra information is available to the authenticated community users? (Choose 2)
+a.	Set up Sharing Rules to grant authenticated users access to their Cases. Applications, and Accounts
+b.	Set Org-Wide Defaults for External Users to Hidden for everything
+c.	Set up Sharing Sets to grant authenticated users access to their Cases, Applications, and Accounts
+d.	Set Org-Wide Defaults for External Users to Private for everything
+
+Answer: C, D
+6.	A public sector agency recently implemented Public Sector Solutions for license and permit use cases. The agency is now planning to get certified for ISO 27001 compliance. One of the essential requirements for achieving this certification is demonstrating that enhanced security, data protection, and auditing capabilities are in place for their implementation.
+What Salesforce add-on product should a technical consultant recommend for the agency's compliance use cases?
+a.	Setup Audit Trail
+b.	Field History Tracking
+c.	Salesforce Shield
+d.	Classic Encryption
+
+Answer: C
+7.	Which three require set up to configure a License Authorization? (Choose 3)
+a.	Business Type
+b.	Regulatory Authority
+c.	Inspection Type
+d.	Regulatory Authorization Type
+e.	Business Profile
+
+Answer: A, B, D
+8.	The City of Snaxboro has several License and Permit forms that are long and complex. Applicants often fill out these forms incorrectly and forget to submit key pieces of information, resulting in requests for more information on their applications. The city wants to use Public Sector Solutions and digitize these forms to increase the accuracy of information submitted by applicants and reduce processing times.
+What three recommendations should a Technical Consultant provide to the city to achieve this? (Choose 3)
+a.	Add spaces in the names of each of the elements. This ensures improvement to OmniScript's load time.
+b.	Create a PDF form and integrate it with the Public Sector Solutions application intake form process
+c.	Review the application forms and find logical points in the process that can be broken into shorter steps.
+d.	Review the application forms and try to replicate them as much as possible in a single step using OmniScripts.
+e.	Analyze all the application forms and create simple, reusable OmniScripts for processes that are repeatable.
+
+Answer: C, D, E
+9.	Which Experience Cloud template contains pre-configured components for Licensing and Permitting use cases?
+a.	Public Sector Solution Template
+b.	There is no pre-configured template
+c.	The customer Account Portal template.
+d.	The Licenses and Permits template
+
+Answer: D
+10.	A public sector agency is looking to digitize its operations for Emergency Response. As the technical consultant on the project, the expectations are to roll out a public facing portal that allows citizens to submit a simple emergency request with some basic information.
+Which two are the correct approaches a consultant should take to meet these objectives? (Choose 2)
+a.	Build a digital experience site using pre-configured emergency response management (ERM) specific template
+b.	Create a custom Case Record Type and leverage a prebuilt Contact Support Form
+c.	Build a digital experience site using the Help Center template based on the agency's requirement
+d.	Leverage prebuilt Emergency Service Request flow.
+
+Answer: A, D
+11.	A government agency is implementing Public Sector Solutions and their intake officer is looking to create a document checklist and review business license applications only. The agency is looking to create a document type for business license applications using the Intelligent Document Automation (IDA) and restrict the record access to the intake officer only. 
+What are the three steps a technical consultant should configure to satisfy the agency's use case? (Choose 3)
+a.	Assign permissions and permission sets for application forms
+b.	Enable Intelligent Document Automation
+c.	Turn on Document Checklist
+d.	Create a document type under Notes and Attachment
+e.	Create a Document Type
+
+Answer: B, C, E
+12.	A government agency recently implemented Public Sector Solutions to drive efficiency in its licensing programs; they are leveraging OmniStudio in their implementation. Post-implementation, some stakeholders still have efficiency concerns with certain parts of licensing processing.
+Which OmniStudio feature could a technical consultant recommend to identify potential areas for further improvement?
+a.	OmniStudio Tracking Service
+b.	Field tracking services
+c.	Event Monitoring
+d.	Roll Up libraries
+
+Answer: A
+13.	A Public Sector Organization (PSO) would like to enhance its publicly available website, built in Experience Cloud, to allow constituents to report their concerns about someone's health or safety. The PSO is already using Public Sector Solutions. The requirement from the PSO is that the constituent should be able to report their concerns both as authenticated users and anonymously. Additionally, internal staff should be able to separately track their investigations and any follow-up in a separate Case.
+Leveraging Public Sector Solutions functionality, what configuration should the Technical Consultant use to meet the requirements?
+a.	Use the Complaint Case and Case objects.
+b.	Use record types on Case, one for the constituents and one for internal staff
+c.	Use the Public Complaint and Case objects.
+d.	Use a custom object for the Complaint with a lookup relationship to Case.
+
+Answer: C
+14.	A user called in for a status update on their application. In reviewing the application, the caseworker has come to find out that the application was incorrectly prioritized. The case worker's supervisor advised the case worker to check the decision log to see exactly why the application was prioritized the way it was. However, the caseworker cannot see the component even though the Administrator has confirmed it is on the page layout.
+What should the Administrator check for next?
+a.	Verify that the case worker has the Decision Explainer Permission set.
+b.	Verify that the case worker has Rules Engine Runtime permission.
+c.	Verify that the case worker has OmniStudio Admin permission.
+d.	Verify that the case worker has OmniStudio User permission.
+
+Answer: A
+15.	A public sector agency is leveraging the Business Rules Engine for its Licensing & Permitting implementation. The agency needs to allow multiple permits for a single application, and the permit fee is calculated based on the type of permits selected.
+Which two steps would a technical consultant use to address this use case? (Choose 2)
+a.	Add a Lightning Component to query and Aggregate the total value of all permits
+b.	Add an Aggregate step to the group and add the SUM function
+c.	Provide Permission Sets to users for the Expression Set and Lightning Component
+d.	Add an Aggregate Group to the end of the Expression Set
+
+Answer: B, D
+16.	When configuring an inspection, the administrator wants a violation record to be automatically generated when an inspector indicates that a standard requirement failed or an issue was identified.
+What is the recommended approach for configuring the inspection to achieve this requirement?
+a.	Create a new violation type record and associate it with an appropriate Assessment Indicator Definition. Select the "Auto-generate" checkbox so it will generate a Violation record whenever the AID fails.
+b.	In the "Results" picklist field of the Inspection Assessment Indicator Object, edit the "Fail" and "Issue" picklist values and select the "Violations" checkbox for the values to generate a Violation record when selected.
+c.	Build an auto-launched Flow that will get all the assessment questions in an inspection. For each question that has a result marked as "Issue" or "Fail", generate a Violation record.
+
+Answer: B
+17.	A government agency does not have a universal requirement for storing a grantee's data after a grant has been fully disbursed and closed. Some grantees may ask to have their data maintained if involved in legal proceedings.
+How can a government agency best comply with the grantee's request for historical data storage while at the same time adhering to the request not to use/process the historical data?
+a.	Export the grantee's data to retain it.
+b.	Keep the data in Salesforce and make it invisible to the users and system to restrict the processing of the data.
+c.	Assign the data to a specific public group and make those records inactive
+d.	Export the grantee's data to retain it. Then, delete their data from Salesforce.
+
+Answer: D
+18.	A government agency wants to provide the ability for an external customer to apply for a grant. They require data about the applicant – their financial status, project plans, and other details, which must match the structure of their paper form to comply with the Paper Reduction Act. The expectation is that there will be a lot of interest in this grant, and a high volume of applications will occur. It is also required to have pixel-perfect branding of the application within unauthenticated website.
+What tool(s) would be required to provide an application form like experience to enter this data?
+a.	OmniChannel, Flows, Apex, and DataLoader
+b.	OmniScripts, Einstein Al, Assessments, and Grants
+c.	OmniScripts, DataRaptors, Integration Procedures, and FlexCards
+d.	Application Form, Lightning Web Components, Communities, and Applications
+
+Answer: C
+19.	A government agency is evaluating the use of Public Sector Solutions. Their legacy solution has been in place for over 20 years; many of their current processes and files are still manual and paper-based. The agency would like to digitize and automate more of its processes and files going forward.
+Which Public Sector Solution should a Technical Consultant recommend for this use case?
+a.	Workflows
+b.	Smart Forms
+c.	Business Rule Engine
+d.	Intelligent Document Automation
+
+Answer: D
+20.	A Public Sector Organization (PSO) would like to deploy a digital experience that enables constituents to sign up for volunteer projects.
+Which Permission Set License should be assigned to a volunteer to allow them to sign up?
+a.	Community Response for Public Sector
+b.	Emergency Response for Public Sector
+c.	Volunteer Management for Community
+d.	Public Sector for Community
+
+Answer: C
+21.	A customer wants to define a specific set of three documents that are required for a business application. They want to provide a checklist that is easy for the applicant to know what needs to be uploaded and manage the uploads easily, but they also want to be consistent with requiring these documents for every business application.
+What are the three steps required to do this? (Choose 3)
+a.	Create three Document Checklist Items specifying the required document types for the Action Plan Template & Publish it
+b.	Create three Tasks specifying the required document types for the Action Plan Template & Publish It
+c.	Create an Action Plan Template with Target Object as Business License Application
+d.	Create three Document Checklist Items specifying the required document types tied to the Business License Application
+e.	Create a flow automation to auto-associate the published action plan template to new Business License Applications as they are created
+
+Answer: A, C, E
+22.	A customer has specific steps/tasks that need to be performed every time a new Business License Application comes in. The following actions must be completed:
+1. The applicant must upload an image of their driver's license
+2. The license reviewer must perform a background check within five business/working days
+3. The license reviewer must enter the background check results into an external system manually within two business days of completing the background check
+4. The license reviewer must provide a recommendation to the approver to approve/reject the application & submit it for review
+5. The license reviewer may add additional steps/tasks for a particular application as needed
+Which statement is true regarding Action Plan Templates relative to the business requirements above?
+a.	An action plan template can be created for the business license application object, and a document checklist item for the Image upload can be created
+b.	The reviewer users cannot create their own tasks within a predefined action plan template
+c.	Action plans cannot have tasks with due dates dependent upon prior tasks within the action plan
+d.	A document checklist item for an action plan template cannot be created
+
+Answer: A
+23.	System Administrator for Public Sector Solution main responsibility is to automatically map and set the fees for each application to ensure the correct fees are mapped.
+Which Business Rules Engine tool is used here?
+a.	Workflow Field Updates
+b.	Data matrices
+c.	Process Builder
+d.	Decision Matrices
+
+Answer: D
+24.	Bobahaven has purchased the Licenses, Permits, and inspections modules of Public Sector Solutions and is eager to transform its constituents' experience by providing authenticated digital permit applications and self-service for constituents. Bobahaven's marketing team has provided the consultant with branding guidelines and asset files. The project sponsor has indicated that while brand standards are important to comply with, the speed to market of this constituent digital experience is a higher priority.
+Which two Experience Site templates will the consultant select for building and deploying an authenticated digital experience with some custom branding but with an emphasis on an accelerated development timeframe? (Choose 2)
+a.	Select the BYO (Lightning Web Runtime) template and deploy custom-built Lightning Components.
+b.	Select the Licenses and Permits Experience Site template, and customize the theme.
+c.	Select the Help Center Experience Site template, and customize the theme.
+d.	Select the BYO (Aura) template and deploy a mix of custom-built Lightning Components with standard components.
+
+Answer: B, C
+25.	A public sector agency plans to use Public Sector Solutions for grants management. There are no in-house developers in the agency, and they are worried that some of the installation steps may potentially require development skills and the use of developer tools such as VS Code & SalesforceDX.
+Which steps for Public Sector Solutions setup and installation require the use of such developer tools?
+a.	Activate DataPack OmniScripts and Integration Procedures
+b.	Installation of OmniStudio Package in the org
+c.	Deploy the DataPack Lightning Web Component Files to the Org
+d.	Download Public Sector Sample DataPacks from Process Library
+
+Answer: C
+26.	A public sector agency recently implemented Public Sector Solutions for Licenses, Permits, and Inspections. The agency now wants to enable analytics to gather key metrics on the number of licenses issued, the number of permits revoked, and the number of inspections made per month. The agency has enabled analytics by turning on the "Enable CRM Analytics" setting. The agency wants to set up administrator users who will create and manage the Analytics for Licenses, Permits, and Inspections app.
+What two permission sets are required to set up the administrator users for analytics? (Choose 2)
+a.	CRMA for Public Sector Admin
+b.	CRM Analytics Admin
+c.	CRM Analytics LPI Admin
+d.	CRM Analytics Plus Admin
+
+Answer: A, D
+27.	Foodvania is using Business Rules Engine (BRE) to help with the application review process in their Public Sector Solutions implementation. The Administrator of Foodvania's Salesforce instance has been tasked with finding out why some applications are being prioritized incorrectly.
+Where in the current configuration would an Administrator look to find a plausible explanation for the incorrect prioritization?
+a.	Check the entry condition.
+b.	Check the Expression Set.
+c.	Check the Calculation.
+d.	Check the Decision Matrix.
+
+Answer: B
+28.	What is right order of the Grantmaking lifecycle?
+a.	Engage, Award, Plan, Review.
+b.	Plan, Engage, Award, Review.
+c.	Review, Award, Engage, Plan
+
+Answer: B
+29.	Bobahaven has implemented the Licenses, permits, and inspections modules of Salesforce Public Sector Solutions to enable their permit application and approval processes. Permits received over 12 month require additional manage sign-off before approval. For regulatory compliance, the application's history and approval must be auditable.
+What will technical consultant suggest to Bobahaven is the solution for this requirement?
+a.	Implement an approval escalation rule that escalates applications to the user's manager when the application duration is longer than 12 months.
+b.	Implement an approval process that routes an approval request to the user's manager when the application duration is longer than 12 months.
+c.	Implement business Rules Engine to identify application over 12 months and train staff to use Chatter to request approval from their manager.
+d.	Implement a Flow to identify applications over 12 months and assign ownership of the application to the user's manager for approval.
+
+Answer: B
+30.	A governance agency is implementing Public Sector Solutions and is looking for a solution to automatically read the constituent's date of birth from a scanned document and map it to a field in the Application record using the intelligent Form Reader (IFR).
+What three steps should a technical consultant configure to satisfy the agency's use case? (Choose 3)
+a.	Enable Intelligent Form Reader
+b.	Enable OCR Setting in the Document
+c.	Map Form Types to Objects
+d.	Enable Data Raptor to read information from a scanned document
+e.	Set Up Data Extraction
+
+Answer: A, C, E
+31.	A public sector agency recently implemented Public Sector Solutions for the inspection and license renewal of food outlets in the city. The want to set up dynamic assessments where assessment questions are categorized for use in different scenarios depending on whether the outlet is take-way, dining, or a combination of both. The categorization only applies to specific questions in the assessment.
+Two which objects should they add new categories? (Choose 2)
+a.	Assessment Question
+b.	Assessment Task Definition
+c.	Action Plan
+d.	Assessment indicator Definition
+
+Answer: A, D
+32.	A Technical Consultant is implementing an experience site for a government agency where they will be accepting grant applications during a specific window of time. The Technical Consultant expects a high volume of interest in this grant offering.
+What three steps or tools should be leveraged to ensure the solution can support this surge? (Choose 3)
+a.	Perform UAT testing to find defects in the code
+b.	Set up IP restrictions to control who can access the website and when
+c.	Identify expensive processes to offload to asynchronous processes.
+d.	Implement CDN and waiting rooms
+e.	Analyze and test the application for the expected load with a load testing tool
+
+Answer: C, D, E
+33.	The Department of Disaster Assistance has received the approval to fund government agencies if a disaster occurs in their region.
+What is the best solution to capture the fund-related requirements, objectives, and supporting documents?
+a.	Utilize the Funding Program Request object to capture the details
+b.	Utilize the "Funding Program" object to capture the details
+c.	Utilize the "Funding Request" object to capture the details
+d.	Utilize the "Business Licence Application" object to capture the details
+
+Answer: B
+34.	A government agency is planning for a project implementation. The project has to comply with regulations for storing Protected Health Information (PHI).
+What are two different Salesforce security tools that can be used to meet this requirement? (Choose 2)
+a.	Field Audit Trail
+b.	Setup Audit Trail
+c.	Event Monitoring
+d.	Platform Encryption
+
+Answer: C, D
+35.	An agency plans to roll out Public Sector Solutions for implementing Licensing and Inspections. As part of the rollout strategy, one of the features they need to enable is Person Accounts.
+Which statement is true regarding Person Accounts?
+a.	After Person Accounts is enabled in an org, it can be disabled again.
+b.	Person Accounts bring together fields from Opportunity and Contact.
+c.	Record Types are not supported for Person Accounts.
+d.	The Person Account model uses the standard Account object to hold the details about a person.
+
+Answer: D
+36.	A government agency is currently using Business Rules Engine (BRE). Part of the current Prioritization matrix includes household income and household size. To correctly calculate the Households Area Median Income (AMI) pool, the Expression Set needs to calculate the AMI and then evaluate the percentage against a predefined Federal Income Limit table to determine the prioritization pool.
+To accomplish this, the BRE designer should include how many decision matrices?
+a.	1; Only to contain the prioritization pools.
+b.	3; One to contain the percentages in each prioritization pool, a second to contain the household data, and the third to contain the Federal Income limits to evaluate.
+c.	2; One to contain the percentages in each prioritization pool and the second to contain the Federal Income limits to evaluate.
+d.	1; Only one to contain the prioritization pools with the Federal Income Limits.
+
+Answer: C
+37.	Which three work.com managed packages/features can be installed as part of the Employee Experience for Public Sector? (Choose 3)
+a.	Workplace Strategy Planner
+b.	HR Service Center
+c.	Employee Workspace
+d.	Workplace Command Center
+e.	Employee Concierge
+
+Answer: B, C, E
+38.	A government agency plans to implement Public Sector Solutions to manage their grant programs. The agency has decided to use its existing public-facing portal that resides outside the Salesforce platform. The agency needs to allow constituents to submit their grant applications from their existing portal and integrate submitted application data into the appropriate Public Sector Solutions objects in Salesforce.
+What OmniStudio feature can be leveraged to meet this requirement?
+a.	OmniOut
+b.	FlexCards
+c.	DataRaptor
+d.	Integration Procedure
+
+Answer: D
+39.	A customer requires an onsite inspection for every business license application with a retail location. They want to establish a consistent checklist for the inspection, with visibility to the applicable regulatory codes for each checklist item. They also require signatures from the inspected business location owner and the inspector.
+What Action Plan Template and target object should be used for this use case?
+a.	Action Plan Template with Type='lndustries’, Target Object='Visit'
+b.	Action Plan Template with Type='Visit Execution', Target Object = 'Business License Application'
+c.	Action Plan Template with Type='lndustries', Target Object='Business License Application'
+d.	Action Plan Template with Type = 'Visit Execution', Target Object = 'Visit'
+
+Answer: D
+40.	A company discovered that Salesforce already has a pre-built DataPack, that comes with industry-standard procedures; system administrator wants to move and deploy the DataPack, to achieve this.
+Which tool can be used to deploy the DataPack Lightning Web Component?
+a.	VSCode
+b.	VSCode and Salesforce DX
+c.	Change Sets
+d.	ANT Migration Tool
+
+Answer: B
+41.	A government agency is planning to determine applicable fees for customers based on complex data entered by the customer. Business users would like to test this feature with multiple samples before going live.
+How can the agency execute and confirm samples?
+a.	By utilizing the flows
+b.	By utilizing the expression sets in BRE module
+c.	By utilizing the integration procedures
+d.	By utilizing the combination of data raptors and integration procedures
+
+Answer: B
+42.	A public sector entity is looking to implement an Emergency Response management package. 
+Which two features are available as part of the package for Volunteer Management? (Choose 2)
+a.	Chatbot for volunteers
+b.	Automatically update the number of registered volunteers and volunteers needed when shifts are canceled
+c.	Volunteers can sign up for volunteer projects and can report time spent on volunteer activities
+d.	Volunteers can automatically claim reimbursements for the expenses.
+
+Answer: B, C
+43.	A public sector agency has implemented Public Sector Solutions for Licenses & Permits. After the intake of the Permit application, an applicant needs to pay permit fees. This step requires checking permit fees associated with the type of permit in an external system and, at the same time, applying an applicable discount on fees based on the site/address (this data resides in a custom object).
+What feature of Public Sector Solutions can be leveraged to meet this requirement?
+a.	DataRaptor
+b.	Integration Procedure
+c.	FlexCard
+d.	OmniScript
+
+Answer: B
+44.	A government agency recently implemented Inspections Management, but the internal users want an easier way to generate Visits. Currently, the users must navigate to the Related List tab on an Application, scroll to the Visits related list and click 'New.' The users also have lo manually fill all of the fields when creating the Visit record. 
+What is the recommended approach for creating a better user experience when creating a Visit?
+a.	Change the Business License Application and Individual Application pages to have a single related list of Visits on the right panel.
+b.	Create a Screen Flow with the required fields to create a Visit record and add the button to launch the flow on the page layout.
+c.	Advise the government agency that the current method is the best option available without custom code, which they should avoid wherever possible.
+d.	Create a new Action on the Business License Application and Individual Application objects to create a Visit record with Predefined Field Values.
+
+Answer: D
+45.	A large government agency is looking to transform its legacy systems using Salesforce. The agency routinely disperses loans to small and medium businesses using a public portal and the number of users can scale up to more than 100 million in the future. The agency is planning to use Experience Cloud to build this public portal.
+Considering the number of users, what license types should they consider using?
+a.	Customer Community
+b.	Channel Account
+c.	Customer Community Plus
+d.	Partner Community
+
+Answer: A
+46.	A resident in the city of Richdale has concerns about unnecessary debris from construction at a nearby residence and has filed a complaint with the city. The city uses Public Sector Solutions for LPI (Licensing, Permitting & Inspections) to manage residential construction permits.
+What three recommendations should a Technical Consultant provide to the city to handle complaints from residents and tie them back to existing residential construction permits? (Choose 3)
+a.	Link Inspections and Visits to Permit Applications
+b.	Configure Inspections and Visits
+c.	Link Cases to Permits
+d.	Configure Action Plans on Cases and Permits
+e.	Set up Business Rules Engine (BRE) to determine Complaint validity.
+
+Answer: A, B, C
+47.	A government-supported agency that helps constituents track the status of their claims is using Public Sector Solutions. For claim assessors to review and process claims, it is crucial to see the applications' Decision Explanation Logs.
+Which component can be added to see the history of Decision Explanations for a claim?
+a.	Decision Explainer Log History
+b.	Log History
+c.	Audit Log
+d.	Record History
+
+Answer: A
+48.	A government agency wants to automate the validation of an applicant's date of birth from a driver's license or passport.
+Which features are required to automate the validation of the date of birth?
+a.	Files
+b.	Attachments
+c.	Intelligent Form Reader
+d.	Content
+
+Answer: C
+49.	What are two possible use cases for a FlexCard? (Choose 2)
+a.	A widget to perform inline edits and calculations within a table quickly
+b.	A widget to ask multiple pages of questions in the application form
+c.	A widget to aggregate complex data models for quick-glance information
+d.	A homepage widget to quickly launch common processes.
+
+Answer: C, D
+50.	After a grantseeker has submitted an application for review. Foodvania needs to review the Funding Request and allocate the funds appropriately. For audit purposes, all expenditures must be tracked according to how the money was disbursed (Mortgage arrangement, Utility assistance, etc.).
+Which two would the consultant build to handle this request utilizing Public Sector Solutions (PSS)? (Choose 2)
+a.	Recommend using PSS with the Nonprofit Success Pack.
+b.	Recommend using PSS with the Outbound Funds Module.
+c.	Recommend using PSS with the Grants Management product.
+d.	Recommend using PSS with FinancialForce Accounting.
+
+Answer: B, C
+51.	A government agency has implemented an eSignature solution and has chosen DocuSign as the vendor. As part of the nonfunctional requirements, the system needs to poll the status of signed envelopes.
+What is the best way to achieve this requirement?
+a.	Use the ContractDocumentStatusScheduler Apex class to schedule and poll DocuSign for statuses of envelopes submitted as part of the eSignature process.
+b.	Use the ContractStatusScheduler Apex class to schedule and poll DocuSign for statuses of envelopes submitted as part of the eSignature process.
+c.	Use the REST API provided by DocuSign to poll the status of a particular envelope.
+d.	Use the ContractEnvelopeStatusScheduler Apex class to schedule and poll DocuSign for statuses of envelopes submitted as part of the eSignature process.
+
+Answer: D
+52.	A government agency wants to digitize hundreds of PDF forms for its employees.
+Which Employee Experience for Public Sector feature(s) are most important to address this opportunity?
+a.	Salesforce OmniStudio, Flows, Employee and Public Sector Data Models, and Employee Community
+b.	Salesforce Flows, APEX, Custom Objects, and VisualForce
+c.	Salesforce Flows, Customer Community, and Individual Account
+d.	Salesforce Flows, Employee and Public Sector Data Models, and Employee Community
+
+Answer: A
+53.	A public sector organization (PSO) is implementing Public Sector Solutions. As part of this implementation, the PSO is deploying a new site to provide constituents with information about the service they provide. Constituents will be able to register and log into this new site to access some features as well. The PSO needs to ensure that constituents are unable to see each other by default for all sites that they configure. 
+What can the Technical Consultant configure to meet this requirement for the PSO?
+a.	Disable the user sharing in the site administration settings page
+b.	Uncheck the 'Site User Visibility' checkbox in the sharing settings page
+c.	Set the Organization Wide Default for the User Object to "Public Read Only"
+d.	Remove access to the user object from the Permission Set assigned to the external users
+
+Answer: B
+54.	A Public Sector Organization (PSO) is implementing Public Sector Solutions. It has a requirement that they would like to keep a list of assessment indicators that their teams will use during inspections and have those indicators mapped to regulatory codes that team members can reference. 
+Leveraging the Public Sector Solutions data model, how can the Technical Consultant meet the requirement for the PSO?
+a.	Create a master-detail relationship between Regulatory Code and Assessment Indicator
+b.	Use the Regulatory Code Assessment Indicator junction object
+c.	Use the Assessment Indicator Regulatory Code junction object
+d.	Create a lookup relationship on both objects to a junction object called Regulatory CodeMap
+
+Answer: B
+55.	The Department of Disaster Assistance would like to use eSignature capabilities to send the agreements/contracts to its customers.
+Which eSignature providers are readily available without much coding/configuration using Public Sector Solutions toolkit? (Choose 2)
+a.	eSlgnLlve
+b.	Adobe Sign
+c.	DocuSign
+d.	Conga
+
+Answer: B, C
+56.	A government agency would like to standardize its grant funding process and is looking for a solution to prioritize and award funds to the most eligible grant-seekers using Public Sector Solutions.
+What three components should a technical consultant configure to define applicants' eligibility and help with application prioritization? (Choose 3)
+a.	Create a Decision Matrix using BRE
+b.	Create an Application Form using OmniScript Designer
+c.	Create an Application Form using Web-to-Case
+d.	Create an Application Form using Web-to-Lead
+
+Answer: A, B, D
+57.	A Technical Consultant has been asked to give insight to the reviewers explaining how a particular grant seeker was prioritized now that the Prioritization Expression Sets and Matrix have been developed.
+Which three tasks must the Technical Consultant do to accommodate this request? (Choose 3)
+a.	Create a Screen flow and incorporate the Decision Explainer component to display the outcome.
+b.	Create an Apex Trigger to document the decision steps performed.
+c.	Add the Decision Explainer Log History component to the Lightning record page(s).
+d.	Integrate the BRE with Decision Explainer.
+e.	Assign the Decision Explainer Permission Set License to the appropriate user(s).
+
+Answer: A, C, E
+58.	The City of Snaxboro has implemented CRM Analytics for Public Sector but keeps getting an error message when creating the Analytics or the Licensing, Permits, and inspections app. They have verified that their users have the appropriate permission sets assigned.
+What is the most probable cause for the error message?
+a.	There are no Visit records.
+b.	There are no active Action Plan Templates.
+c.	Person Accounts have not been enabled.
+d.	There are no Violation records.
+
+Answer: A
+59.	Bobahaven wants to implement the Grants Management module of Public Sector Solutions. They'd like to allow constituents to apply online for grants and check the progress of grant applications. The CMO and Head of Constituent Services have expressed concerns about the security of the solution. They want to ensure they comply with privacy regulations around the storage and use of constituent's data, and they are wondering how to protect against bots potentially spamming the application forms.
+What should the Tech Consultant suggest Bobahaven to protect the application forms? (Choose 2)
+a.	Enable the Salesforce Spam Check for Experience Sites.
+b.	Deploy grant application OmniScripts on Bobahaven's Experience Site pages set to 'Requires Login."
+c.	Provide constituents with a search page on Bobahaven's website to look up application reference numbers and check the applications progress.
+d.	Implement spam checking for Bobahaven's Experience Site forms using CAPTCHA
+e.	Set the external organization-wide default sharing settings for grant applications objects to Private
+
+Answer: D, E
+60.	An inspector at a large public sector agency is planning to make a visit to inspect restaurants in the city for compliance purposes.
+Which three built-in Lightning Components can they use to conduct efficient visits? (Choose 3)
+a.	Inspection Tab Container
+b.	Inspection Details
+c.	Inspection Calendar
+d.	Inspection Dynamic Dashboards
+e.	Inspection Action
+
+Answer: A, B, E
+61.	A public sector agency implemented Public Sector Solutions for meeting licensing, permitting, and inspection requirements. The inspection team has requested to make a few changes to the existing inspection form. The System Administrator is unable to see the 'Edit' button for the Action Plan template and hence unable to make any changes.
+What could be the reason for this? 
+a.	Edit option needs to be added to Action Plan template page layout
+b.	System Administrator doesn't have "Edit" permissions to Action Plan template
+c.	Once published, an Action Plan template cannot be changed.
+d.	Action Plan template changes have to be requested to Salesforce support team
+
+Answer: C
+62.	The Department of Disaster Assistance is implementing Grants Management using Public Sector Solutions. One of the pain points in the current process is that every grant application reviewer follows a different business process to review the applications received. A solution has been engaged to standardize this process using the Public Sector Solution toolkit. 
+What should be the best solution to achieve this task? 
+a.	Create a guided omniscript guided process to define due diligence steps, related tasks, and documents to collect.
+b.	Develop a standard set of processes/guides to coach the reviewers and ask them to follow them without fail.
+c.	Use Action Plans on Accounts to define due diligence steps, related tasks, and documents to collect.
+d.	Use a screen flow on Accounts to define due diligence steps, related tasks, and documents to collect.
+
+Answer: A
+63.	A government agency is planning a Public Sector Solutions implementation. 
+What are three main constraints that government agencies often have in project implementation? 
+a.	Workshops, Schedule and Cost
+b.	Scope, Tools and Cost
+c.	Scope, Resources and Cost
+d.	Scope, Schedule and Cost
+
+Answer: D
+64.	A government agency uses Public Sector Solutions to manage permits and grant approvals. The approvals team leader wants to improve team efficiency by ensuring everyone in the approvals team can see a summary of their open applications pending approval, including how long the application has been pending approval and the moment they log in to Salesforce for the day.
+In this scenario, which is the correct reporting and analytics solution to provide Approval insights to team members on login?
+a.	Create a custom Approvals report using standard Salesforce Reports and Dashboards and add this to a custom Home Page assigned to the Approver role.
+b.	Provide CRM Analytics licenses to all team members, create a custom Approvals dashboard using CRM Analytics for Public Sector and add this to a custom Home Page assigned to the Approver profile.
+c.	Create a custom Approvals dashboard using standard Salesforce Reports and Dashboards
+d.	Provide CRM Analytics licenses to all team members, create a custom appr report using CRM Analytics for PS and add this to a custom Home Page assigned to the approval role
+
+Answer: B
+65.	A Public Sector Organization (PSO) is already using Grants Management from Public Sector Solutions and has users interacting with the PSO digitally via their Experience Cloud site. The Technical Consultant has already configured the site to allow users to create support requests themselves; however, the support team in the PSO often creates Cases on behalf of external users. The PSO has received feedback that users of the Site are unable to see Cases that the support team has created.
+What can the Technical Consultant configure to make Cases created by the support team visible to the users of the site? 
+a.	Change the Organization-Wide Default settings for Case to Public Read/Write
+b.	Create or modify a sharing set for the Profile used for the Site that gives access to Cases
+c.	Create or modify a permission set that gives access to Cases owned by the support team
+d.	Create or modify a share group for the Profile used
+
+Answer: B
+66.	What 2 core Salesforce Clouds is Public Sector Solutions based on? (Choose 2)
+a.	Service Cloud
+b.	Experience Cloud
+c.	Marketing Cloud
+d.	Admin
+
+Answer: A, B
+67.	A Technical Consultant at the Department of Disaster Assistance is designing a solution for the eSignature related use cases. As part of the research, the architect discovered that Public Sector Solutions provide DocuSign integration without custom coding.
+Which of the three functionalities is readily available with this functionality? (Choose 3)
+a.	Send a contract document for review and signatures.
+b.	Track the signed contract document and update the contract record status.
+c.	Approval process to invalidate a contract document that is pending signatures if a new contract document supersedes it.
+d.	Ability/Request to update the contents of the documents before signing by the reviewer
+e.	Automatically invalidate a contract document that is pending signatures if a new contract document supersedes it
+
+Answer: A, B, E
+68.	A public sector agency needs to build an Experience Cloud template for channel sales workflows. The agency will be recruiting and onboarding associates for issuing licenses for alcohol and beverage distribution. The key requirement is to be able to easily configure lead distribution, deal registration, and marketing campaigns.
+Which Experience Cloud template should they use?
+a.	Customer Account Portal
+b.	Aloha
+c.	Partner Central
+d.	Help Center
+
+Answer: C
+69.	A government agency recently migrated to Salesforce and is very excited to be on board, but their System Administrators have doubts about installing the Omnistudio package.
+Which three tasks must be completed or checked before installing the Omnistudio Package? (Choose 3)
+a.	Enable Orders
+b.	Enable Assets
+c.	Enable Person Accounts
+d.	Ensure the email deliverability access level is set to 'All email' 
+e.	Confirm browser settings meet published minimum requirements
+
+Answer: A, D, E
+70.	Foodvania has adopted Salesforce Public Sector Solutions to get relief to small businesses experiencing hardship due to the pandemic. Foodvania would like the recipients to apply for relief in a self-service portal, allowing for the upload of supporting documentation and the capability to check the status of their application. 
+What should the consultant recommend using?
+a.	Recommend the Outbound Funds Module Which Includes the Grants Portal feature and the procurement for an allotment to Experience Cloud licenses so as the recipients may review their applications status
+b.	The consultant should recommend the Grants Management product which Includes the Grants Portal feature
+c.	The consultant should recommend the Outbound Funds Module Which Includes the Grants Portal feature
+d.	Recommend the Grants Management product with the Outbound Funds Module to give recipients the capability to review their applications status.
+
+Answer: B
+71.	The City of Bobahaven is setting up Employee Experience Management and needs to ensure that sensitive HR data is protected.
+What configuration should the Technical Consultant perform to assist with meeting this requirement?
+a.	Disable all approval processes on the Case object
+b.	Disable the Grant Access Using Hierarchies setting on the Case object
+c.	Mirror the Org Chart into The Role Hierarchy
+d.	Set the Organization-Wide Defaults (OWD) for the Case object to private
+
+Answer: D
+72.	A Consultant supports the City of Snaxboro in setting up a new Licensing & Permitting system. The City is already using Public Sector Solutions for Emergency Response Management capabilities and is planning to use the Licensing & Permitting capabilities available in the same Salesforce instance.
+Which of the following configurations directly impacts the City's Salesforce licensing cost?
+a.	Configuring more than ten different OmniScript Application forms and making them available on an Experience Site for external users to apply.
+b.	Configuring an Application Object Usage Record to track the number of applications processed for License & Permit Management and Emergency Response Management.
+c.	Configuring Business Regulatory Authorization Type Dependencies for external users to view on the Experience site when searching for a specific Permit to apply for.
+d.	Configuring multiple record types for the Individual app etc
+
+Answer: A
+73.	A Public Sector Organization (PSO) is responding to an emergency and wants to provide a way for constituents and businesses to access resources and submit requests for services and programs. The PSO wants to leverage Public Sector Solutions (PSS) components, where possible, and offer a digital experience to end users.
+What three prerequisite items should the Technical Consultant advise the PSO to configure so that PSS components can be used? (Choose 3)
+a.	Install the ERM for PSS Managed Package
+b.	Enable Person Account
+c.	Enable Email-to-Case
+d.	Enable Web-to-Case
+e.	Install the ERM for PSS Unmanaged Package
+
+Answer: A, B, D
+74.	A customer wants to provide recommendations to the public on what kind of license is required for their business. Key attributes are required to determine the correct license type, such as city & country, the volume of current business, & the size of the building. The rules often change for the thresholds for the volume & sizing of the building, so the business needs to be able to update these rules easily.
+What declarative components would be required to ask the public these questions and provide a recommendation based on current rules?
+a.	OmniChannel for capturing answers, a Reference Lookup Matrix to evaluate & recommend a license type
+b.	OmniStudio for capturing answers, Einstein AI to evaluate and recommend a license type
+c.	Lightning Web component for capturing answers, Apex to evaluate & recommend a license type
+d.	OmniScript for capturing answers, Decision Matrix to evaluate & recommend a license type.
+
+Answer: D
+75.	Bobahaven has implemented PSS to manage constituent applications for permits and licenses. However, they've noticed their call center is receiving a large number of phone calls asking similar questions about the new permit & license application processes. Bobahaven is looking for advice on providing up-to-date information about permit and license processes to constituents so their call center inbound call numbers can be reduced.
+Which solution allows constituents to find answers to questions before beginning the app process while reducing implementation & maintenance costs?
+a.	Implement SF Knowledge & publish articles to the Bobahaven public website CMS via outbound API calls.
+b.	Implement SF Knowledge & publish articles to the Bobahaven public website via Lightning Out.
+c.	Implement SF Knowledge & publish articles to an unauthenticated Experience site page for constituents.
+d.	Implement SF Knowledge & publish to auth Experience site page.
+
+Answer: C
+76.	To allow a user to access the Public Sector Solutions Employee Experience pre-built application, which three permission sets need to be assigned? (Choose 3)
+a.	Employee Experience Community Access
+b.	Employee Productivity Plus User Data Access
+c.	Employee Experience for Public Sector
+d.	Employee Productivity Plus Access
+e.	Public Sector Solutions User Access
+
+Answer: B, C, D
+77.	A Public Sector Organization (PSO) is seeking to improve how they manage US community grants and would like to introduce a new portal to allow Organizations to apply for grants. The PSO would also like to improve its internal processes and use the Grants Management package from Public Sector Solutions. The PSO currently uses Salesforce in a minimal capacity, with their staff using the Salesforce Classic UL. 
+In addition to procuring Grants Management licenses, what other three prerequisites should the Technical Consultant advise the PSO are required? (Choose 3)
+a.	Customer Community Licenses
+b.	Enable Chatter
+c.	Enable Web-to-Lead
+d.	Migrate Users to Lightning Experience
+e.	Customer Community Plus Licenses
+
+Answer: B, D, E
+78.	What are the three different key modules of Public Sector Solutions: Business Rules Engine? (Choose 3)
+a.	Decision Matrix
+b.	Decision Table
+c.	Expression Sets
+d.	Expression Maps
+e.	Decision Tree
+
+Answer: A, B, C
+79.	A Public Sector Organization (PSO) has installed Grants Management and would like to ensure that users cannot self-register on the Experience Cloud site, as the PSO would like to register users for now manually.
+What configuration should the Technical Consultant perform to meet this requirement?
+a.	Enable self-registration in the Digital Experiences setup menu
+b.	Update the appropriate contact page layouts and add the 'Register User' action
+c.	Update the appropriate contact page layouts and add the 'Enable Customer User' action
+d.	Enable manual registration in the Digital Experiences setup menu
+
+Answer: C
+80.	Bobahaven has been using SF Service Cloud for some time and has recently implemented PSS to improve its application and grants management processes. The executive team wants to understand the trends and metrics around Bobahaven’s constituent satisfaction with the new system. It is particularly interested in understanding the average time Bobahaven's employees take to resolve constituent service queries now versus their historical performance. Up until now, however, Bobahaven has not been tracking case duration.
+In this scenario, which is the correct reporting an analytics solution to provide ongoing trend reporting of case duration while also minimizing customization?
+a.	Public Sector Case Analytics App, with a newly created custom field to track case duration for new cases
+b.	Public Sector Case Analytics App, leveraging CRM Analytics' case duration formula
+c.	Standard SF Report using the Standard Case report type, with a custom formula
+
+Answer: B
+81.	A public sector organization (PSO) is currently managing an ongoing emergency by utilizing Emergency Response Management. The PSO would like to gain further insights and use their data in Salesforce to help them analyze their data and understand where they need to increase their focus.
+What are two preconfigured dashboards available in the Emergency Response Management package that the Technical Consultant can recommend to the PSO for rapid rollout? (Choose 2)
+a.	Global emergency view
+b.	Emergency hotspots
+c.	Visits
+d.	Emergency Requests Overview
+
+Answer: C, D
+82.	A public sector agency has implemented public sector solutions for managing their Grants program. The agency authorities have received a complaint from an applicant whose eligibility was declined for the program.
+How should the agency authorities check how the eligibility was determined for this application record?
+a.	Use Salesforce debug logs using Developer console to understand how eligibility is being determined
+b.	Do testing with relevant data and check how each test behaves
+c.	Use Decision Explainer to understand how the decision was made
+d.	Use Public Sector Solutions - Selection Explainer to understand how the selection was made.
+
+Answer: C
+83.	A consultant completes a process requirement workshop with a government agency and completed a process map following the workshop. When should the consultant review the process map with the government agency to get sign-off on outlined business requirements?
+a.	After the completion of the design and solution phase
+b.	Before the solution design and solution phase of the project
+c.	During the user acceptance testing of the project
+d.	After the architecture team has reviewed the completed process map
+
+Answer: B
+84.	A public sector agency expects a large number of applications for a grants program. The agency wants to easily qualify and make decisions for applications based on certain conditions.
+Which feature should be leverages for this use case?
+a.	Business Rules Engine
+b.	Apex Trigger
+c.	Process Builder
+d.	Visual Flow
+
+Answer: A
+85.	Which component can be used to display the memberships and relationships between household members? 
+a.	Actionable Relationship Center
+b.	Hierarchical View
+c.	Interaction Summaries
+d.	Flex Cards
+
+Answer: A
+86.	A chronological view of constituent Interactions?
+a.	Timeline
+b.	Events and Milestones
+c.	Record Alerts
+
+Answer: A
+87.	Which component routes documents individually to different approvers? 
+a.	Intelligent Document Reader
+b.	Document Checklist Items
+c.	OmniStudio Document Generation
+d.	Intelligent Document Automation
+
+Answer: B
+88.	A framework to display action from multiple data sources? 
+a.	Timeline
+b.	Events and Milestones
+c.	Record Alerts
+
+Answer: A
+89.	Summary of important events in a person's or household's history?
+a.	Timeline
+b.	Events and Milestones
+c.	Record Alerts
+
+Answer: B
+90.	What are two examples of when to use OmniScript? (Choose 2)
+a.	Create assessments that require calculations and code
+b.	Create pre-screening and intake forms
+c.	Send documents to constituents
+d.	Create forms and scripts to guide call-center agents
+
+Answer: B, D
+91.	What does Type Ahead do when used with a DataRaptor?
+a.	Create Salesforce records when completing OmniScripts
+b.	Display a list of accounts in the results
+c.	Extract or Query existing Salesforce data into OmniScripts
+d.	Manage complex data structures natively on Salesforce
+
+Answer: C
+92.	Which component can be used to create grant awards and contract documents to send to constituents?
+a.	OmniStudio Document Generation
+b.	Intelligent Document Reader
+c.	Document Checklist Items
+d.	Intelligent Document Automation
+
+Answer: A
+93.	Which type of document generation occurs asynchronously in OmniStudio Document Generation?
+a.	All Types
+b.	Client-side
+c.	Checklist items
+d.	Server-side
+
+Answer: D
+94.	Which type of lookup table targets the management of individual records and allows data to be stored in separate objects?
+a.	Decision Explainer
+b.	Expression Sets
+c.	Decision Tables
+d.	Decision Matrix
+
+Answer: C
+95.	Which component consolidates multiple microservices into composite API and caches reusable API responses?
+a.	Service Innovations
+b.	Data Raptors
+c.	OmniStudio
+d.	Integration Procedures
+
+Answer: D
+96.	What is the first step in creating an Experience Cloud site?
+a.	Activate Personal Notes.
+b.	Enable Digital Experiences.
+c.	Create Permission Sets.
+d.	Register Person Accounts
+
+Answer: B
+97.	How can you preview your site to see how it looks in a desktop browser window and on a mobile device?
+a.	Use Experience Builder.
+b.	Use Cloud site.
+c.	Use Digital Experiences.
+d.	Use an Experience Cloud Template
+
+Answer: A
+98.	Why is it important to use the Audit Trail feature with Identity Verification? (Choose 2)
+a.	To search for possible constituent matches and verify with external databases
+b.	To keep a log of details to view and filter through
+c.	To configure verification questions from multiple objects
+d.	To meet compliance requirements
+
+Answer: B, D
+99.	Configure OmniScript to populate PDFs with inputs from any form or assessment created in the component.
+a.	False
+b.	True
+
+Answer: B
+100.	What's the most efficient way for Salesforce Public Sector Solutions customers to help constituents figure out the right licenses and permits to get?
+a.	Prescreen constituents with assessment questions and provide recommendations.
+b.	Remind constituents to call their local contact center and get recommendations.
+c.	Open additional office hours for constituents to book appointments and get recommendations.
+d.	Leave it to constituents to determine the appropriate authorizations.
+
+Answer: A
+101.	Which License and Permit Management capabilities help reviewers get a consolidated view of account's applications, inspections, violations, enforcement actions, and public complaints?
+a.	Community Components
+b.	Action Plans
+c.	Business Rules Engine
+d.	Hierarchical View
+
+Answer: D
+102.	What need to be done to digitize paper-based documents? (Choose 3)
+a.	Set up Data Extraction
+b.	Enable OCR
+c.	Map form types to the object
+d.	Enable Intelligent Form Reader.
+
+Answer: A, C, D
+103.	A government agency would like to ensure that fee calculations for its licensing programs are done automatically and correctly; the System Administrator needs to ensure that the data type must be currency.
+Where in the Expression Sets can the Administrator set the data type as Currency?
+a.	Under Add Resource in Expression Sets
+b.	Under OmniScripts and while setting options
+c.	Under the Decision Table
+d.	Entry Criteria for Process builder
+
+Answer: A
+104.	A public sector agency recently implemented Public Sector Solutions for the inspection and license renewal of restaurants in the city. A new inspector has been onboarded to conduct the inspections, but they cannot access the Action Plans feature. All other inspectors can access Action Plans without any problems.
+What could be causing this behavior?
+a.	Person Account Models have not been enabled on the org.
+b.	The Enable Notes permission has not been selected for the new inspector.
+c.	The Salesforce user for the new inspector is disabled.
+d.	Action Plans Permission Set has not been assigned to the new inspector.
+
+Answer: D
+105.	A government agency has set up a program to provide government funding to local business owners. Grantseekers need to be able to collaborate with their internal stakeholders during the application process. Additionally, Grant Managers overseeing applications within the government agency need to be able to collaborate with other government employees during the application review process.
+What solution would a technical consultant recommend to solve the outlined use case?
+a.	Handle funding request collaboration through email and log activity on Applications.
+b.	Collaborate internally and externally through the Funding Request Application Feed.
+c.	Configure Invite Collaborators for Funding Request Applications.
+d.	Add a 'Requires Collaboration' custom field to the Funding Request object.
+
+Answer: C
+106.	A government agency plans to implement Public Sector Solutions for its licensing needs. They plan to leverage Business Rules Engine (BRE) to customize the solution to meet their business needs.
+Which statement correctly describes the relationship between Expression Sets and Decision Matrices in the context of BRE?
+a.	Decision Matrices perform a series of calculations using matrix lookups and user-defined variables and constants.
+b.	Expression sets call decision matrices, which are tables that allow implementing of complex rules in a systematic, readable way.
+c.	Expression Sets match input values to a table row and return the row's output values,
+d.	Expression sets and decision matrices accept XML input from and return JSON output to, OmniScripts.
+
+Answer: B
+107.	A government agency wants to implement the Licenses, Permits, and Inspections modules of Public Sector Solutions. The agency needs to issue licenses and permits to two different sets of constituents; business constituents and private constituents. The agency would like to roll out licenses and permits to their business constituents first, followed by the private constituents at a later date.
+What data model and implementation strategy should a technical consultant recommend to the government agency for this use case?
+a.	Implement the Business Account and Contact data model for business constituents now, and implement the Person Account data model for private constituents at a later date.
+b.	Implement the Business Account and Contact data model for business constituents now, and implement the Household Account and Contact data model for private constituents at a later date.
+c.	Implement both the Business Account and Contact data model for business constituents and the Person Account data model for private constituents at the same time.
+d.	Implement both the Business Account and Contact data model for business constituents and the Household Account and Contact data model for private constituents at the same time.
+
+Answer: A
+108.	A customer wants to view multi-level data related to an Account, such as all the inspections performed and the regulatory violations found. They want to see this on the Account page layout.
+What solution should the technical consultant use?
+a.	Use an Aura Lightning Component
+b.	Use a Lightning Web Component
+c.	Use a Hierarchical View component
+d.	Use an AppExchange component
+
+Answer: C
+109.	Bobahaven has implemented the Licenses, Permits, and Inspections modules of Salesforce Public Sector Solutions to enable their permit application and approval processes. Bobahaven's contact center management team has noticed an increase in complaints to the contact center regarding lengthy application response times. Bobahaven has asked for guidance on identifying applications that are taking longer than the published Service Level Agreement (SLA) for approval times and proactively resolving these to improve the constituent experience.
+What should a technical consultant recommend to Bobahaven to solve this problem?
+a.	Implement Entitlements and Milestones for Applications, including internal notifications and escalations after the application has breached the agreed SLA.
+b.	Implement Entitlements and Milestones for Applications, including internal notifications and escalations when the application is about to breach the agreed SLA.
+c.	Implement Cases with Entitlements and Milestones, including internal notifications and escalations when the application is about to breach the agreed SLA.
+d.	Implement Cases with Entitlements and Milestones, including internal notifications and escalations after the application has breached the agreed SLA.
+
+Answer: B
+110.	What are the two key document types that a consultant might be asked to produce for Public Sector Solutions implementation? (Choose 2)
+a.	Budget Plan
+b.	Functional Requirements Specification (FRS)
+c.	Marketing Plan
+d.	User Stories
+
+Answer: B, D
+111.	The employee object has to be linked to the person account to use the Public Sector data model with the Employee data model.
+How should the employee object be linked with other objects?
+a.	PersonAccount->User->Employee
+b.	User -> Individual <- Custom employee object
+c.	Contact -> Individual <- Employee
+d.	PersonAccount -> Individual <- Employee.
+
+Answer: D
+112.	An Administrator at a government agency has created a new version of their Business Re-Opening Inspection by cloning and updating the Action Plan Template. However, upon selecting the Business Re-Opening Action Plan, the inspection generated is still based on the old Action Plan Template.
+What is most likely the reason for this issue?
+a.	The new Action Plan Template has not been activated
+b.	The new Action Plan Template has the same name as the previous template.
+c.	The Inspection Type must also be cloned to create a new version for users to select.
+d.	The Inspection Type has not been updated with the new Action Plan Template.
+
+Answer: D
+113.	The city of Sandbox has been using Public sector solution for some time now. The city wants to quickly gain insights.
+Which tool is recommended to help them achieve this requirement?
+a.	Salesforce Einstein
+b.	Salesforce Reports and Dashboards
+c.	Tableau for Public Sector
+d.	CRM Analytics for Public Sector
+
+Answer: D
+114.	Often, one permit is dependent on another, and businesses require a specific set of permits to do business. The City of Snaxboro would like to show its constituents all the permits required for different business types, so they know exactly what they need to apply for. 
+What is the recommended approach for building out this functionality?
+a.	Create an OmniScript with all the applicable Business Types. Based on the Business Type selected, enable a conditional section to display all the associated permits that are required. Embed this OmniScript on the Experience Site for applicants to use by selecting the Business Type and viewing the associated permits.
+b.	Create a new Business Regulatory Authorization Type Dependency record by selecting the Parent Business Regulatory Authorization Type that must be applied first and the Dependent Business Regulatory Authorization Type that must be applied after getting the parent. Ensure the Show Dependent Permits section is available in the portal for applicants to view.
+c.	Create a custom object called "Permit Dependency" and make it a junction object between the Business Type object and Regulatory Authorization Type object. Create a FlexCard that allows the use to select the Business Type from a picklist and display the associated Permit Dependency records. Embed this FlexCard on an Experience site for applicants to use.
+d.	Create a custom object called Permit Dependency and make it a junction object between the Business Type object and Regulatory Authorization Type object. Configure the Permit Dependency records and embed a list view of the Business Types on the Experience Site for applicants to click and review related dependencies.
+
+Answer: B
+115.	Bobahaven has previously implemented Salesforce Service Cloud to handle constituent queries and complaints, including a constituent self-service digital experience. This was implemented previously using the Help Center template. Bobahaven is now ready to implement the Public Sector Solutions Licenses, Permits, and Inspections modules, and wants to provide constituents with access to digital application forms.
+What is the right solution for this requirement that minimizes customization and site maintenance?
+a.	Create OmniOut components and deploy them to the existing Help Center experience site.
+b.	Create a new Applications digital experience using the Licenses and Permits Experience Site template, and deploy OmniOut components to the new experience site.
+c.	Create new pages and deploy components such as OmniScripts and FlexCards within the existing Help Center experience site.
+d.	Create a new Applications digital experience using the Licenses and Permits Experience Site template, and deploy components such as OmniScripts and FlexCards to the new experience site.
+
+Answer: D
+116.	Department of Disaster Assistance has started implementing a "Grants Management' project using public sector solutions tools. As part of the business process, the department staff has to send an agreement to the Grant Seeker on the funding amount and related conditions. The turnaround time from both parties in exchanging the documents with signatures takes longer than expected.
+What is the best way to solve the problem using the available toolset with minimum/less coding?
+a.	Install and configure the DocuSign managed package for Salesforce and send the document envelope from the flow using standard DocuSign actions
+b.	Install and configure the DocuSign managed package for Salesforce and send the document envelope from the flow using apex action
+c.	Set up the DocuSign integration electronic Signature and use Omniscript GenericDocuSign/ObtainEsignature to send the document to related parties
+d.	Set up the DocuSign integration electronic Signature and use Omniscript GenericDocuSign/sendEsignature to send the document to related parties
+
+Answer: C
+117.	Which Salesforce feature can be used to automate time-based actions for public sector workflows?
+a.	Scheduled Flows
+b.	OmniScripts
+c.	Data Import Wizard
+d.	Validation Rules
+
+Answer: A
+118.	How can you ensure a Public Sector Solutions implementation meets scalability requirements?
+a.	By using prebuilt Salesforce templates.
+b.	By defining flexible data sharing rules.
+c.	By enabling Field-Level Security for all users.
+d.	By integrating only with third-party systems.
+
+Answer: B
+119.	How does role-based access benefit Public Sector Solutions? (Choose 2)
+a.	By simplifying the setup of digital portals.
+b.	By enabling citizen self-service functionality.
+c.	By restricting data visibility to authorized users.
+d.	By ensuring data security and compliance.
+
+Answer: C, D
+120.	What is a critical requirement for implementing Employee Experience Management in PSS?
+a.	Mapping employee feedback to actionable insights.
+b.	Enabling omnichannel communication for employees.
+c.	Configuring self-service portals for task management.
+d.	Setting up a centralized database for document storage.
+
+Answer: A
+121.	Which PSS package is essential for managing large-scale emergency responses?
+a.	Grants Management Package
+b.	Incident Management Package
+c.	OmniStudio Console
+d.	Employee Experience Management
+
+Answer: B
+122.	What is the first step when discovering and designing a Public Sector Solutions implementation?
+a.	Mapping personas and requirements.
+b.	Configuring OmniStudio components.
+c.	Conducting workshops to gather business requirements.
+d.	Automating workflows using Flow Builder.
+
+Answer: C
+123.	How should you document a Public Sector Solutions implementation to align with best practices?
+a.	Using predefined templates for all processes.
+b.	Including user training plans only.
+c.	Automating documentation generation.
+d.	Highlighting all configurations and customizations.
+
+Answer: D
+124.	What is the role of OmniStudio Integration Procedures in Public Sector Solutions?
+a.	Guiding users through interactive workflows.
+b.	Automating backend processes and data integrations.
+c.	Managing role-based data access.
+d.	Enhancing document automation workflows.
+
+Answer: B
+125.	When configuring Service Cloud for Public Sector Solutions, which feature should be used to manage citizen requests effectively?
+a.	Knowledge Base
+b.	Approval Processes
+c.	External Objects
+d.	Case Management
+
+Answer: D
+126.	Which Salesforce capability allows for efficient document review and approval within Public Sector Solutions?
+a.	Approval Processes
+b.	Business Rules Engine (BRE)
+c.	Document Storage Objects
+d.	OmniStudio DataRaptors
+
+Answer: A
